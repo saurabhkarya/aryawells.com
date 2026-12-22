@@ -1,0 +1,54 @@
+/* aryawells.com page styles. Colours, fonts and base type come from brand.css (a copy of the shared brand tokens:
+   ~/Arya/04_Business_Projects/SAKA Studio/Branding/tokens/saka.css). */
+html { scroll-behavior: smooth; }
+img { max-width: 100%; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.top { display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; align-items: center; padding: 24px 0; border-bottom: 1.5px solid var(--saka-ink); }
+.saka .logo { height: 40px; }
+.top nav { display: flex; flex-wrap: wrap; gap: 12px 28px; font-weight: 500; }
+.saka .top nav a { color: var(--saka-ink); text-decoration: none; }
+.saka .top nav a:hover { color: var(--saka-blue); text-decoration: underline; }
+.hero { padding: 88px 24px 96px; display: grid; gap: 28px; justify-items: start; }
+.hero .now { display: flex; align-items: center; gap: 12px; color: var(--saka-ink-2); font-size: 16px; }
+.hero .now::before { content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--saka-blue); }
+.hero h1 { max-width: 19ch; }
+.hero .lede { max-width: 62ch; }
+.row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
+.saka .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; font-weight: 600; }
+.arrow { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+section.band { padding: 80px 0 88px; border-top: 1px solid var(--saka-line); }
+.band h2 { margin: 10px 0 0; font-size: 36px; }
+.projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 40px; }
+.saka .card { display: flex; flex-direction: column; gap: 14px; padding: 18px 18px 26px; }
+.cover { aspect-ratio: 16 / 10; width: 100%; border-radius: 3px; display: block; object-fit: cover; }
+.photo-top { object-position: center 30%; }
+div.cover { display: flex; align-items: flex-end; padding: 20px; background: var(--saka-paper-deep); font-weight: 700; font-size: 27px; line-height: 1.25; }
+.saka div.cover.ink { background: #101322; color: #F6F4EE; align-items: center; justify-content: center; }
+.saka div.cover.ink .logo { color: #F6F4EE; height: 46px; }
+.card .kind { font-size: 14.5px; color: var(--saka-muted); }
+.card h3 { font-size: 23px; }
+.card p { color: var(--saka-ink-2); font-size: 16px; }
+.card .go { margin-top: auto; padding-top: 6px; display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 16px; }
+.jobs { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: 40px 48px; }
+.job { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 6px 24px; padding: 22px 0; border-top: 1px solid var(--saka-line); }
+.job:first-child { border-top: 1.5px solid var(--saka-ink); }
+.job .num { font-size: 14.5px; padding-top: 3px; color: var(--saka-muted); }
+.job p { color: var(--saka-ink-2); margin-top: 4px; }
+.job strong { font-weight: 600; }
+.saka .contact { background: #101322; color: #F6F4EE; padding: 88px 0 56px; }
+.contact h2 { margin: 14px 0 0; font-size: clamp(30px, 4.6vw, 50px); line-height: 1.2; max-width: 20ch; }
+.saka .contact .label { color: #9A9DB2; }
+.saka .contact a { color: #F6F4EE; text-decoration-color: #6C82FF; }
+.saka .contact a:hover { color: #8E9FFF; }
+.contact .mail { display: inline-block; margin-top: 32px; font-size: 22px; font-weight: 600; text-decoration-thickness: 2px; text-underline-offset: 6px; overflow-wrap: anywhere; }
+.end { margin-top: 72px; padding-top: 24px; border-top: 1px solid #2B2F4A; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 15px; color: #C6C7D3; }
+.end span + span { display: flex; gap: 24px; }
+@media (max-width: 960px) { .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); } .jobs { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
+@media (max-width: 640px) {
+  .saka .logo { height: 36px; }
+  .hero { padding: 56px 24px 64px; }
+  .projects { grid-template-columns: minmax(0, 1fr); }
+  section.band { padding: 60px 0 64px; }
+  .band h2 { font-size: 29px; }
+  .job { grid-template-columns: minmax(0, 1fr); }
+}
