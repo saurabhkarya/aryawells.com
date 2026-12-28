@@ -8,7 +8,9 @@ img { max-width: 100%; }
 .top nav { display: flex; flex-wrap: wrap; gap: 12px 28px; font-weight: 500; }
 .saka .top nav a { color: var(--saka-ink); text-decoration: none; }
 .saka .top nav a:hover { color: var(--saka-blue); text-decoration: underline; }
-.hero { padding: 88px 24px 96px; display: grid; gap: 28px; justify-items: start; }
+.hero { padding: 88px 24px 96px; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px 64px; align-items: center; }
+.hero-text { display: grid; gap: 28px; justify-items: start; }
+.portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 3px; display: block; }
 .hero .now { display: flex; align-items: center; gap: 12px; color: var(--saka-ink-2); font-size: 16px; }
 .hero .now::before { content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--saka-blue); }
 .hero h1 { max-width: 19ch; }
@@ -48,7 +50,7 @@ div.cover { display: flex; align-items: flex-end; padding: 20px; background: var
 .contact .mail { display: inline-block; margin-top: 32px; font-size: 22px; font-weight: 600; text-decoration-thickness: 2px; text-underline-offset: 6px; overflow-wrap: anywhere; }
 .end { margin-top: 72px; padding-top: 24px; border-top: 1px solid #2B2F4A; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 15px; color: #C6C7D3; }
 .end span + span { display: flex; gap: 24px; }
-@media (max-width: 960px) { .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); } .jobs { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
+@media (max-width: 960px) { .hero { grid-template-columns: minmax(0, 1fr); } .portrait { order: -1; width: 112px; aspect-ratio: 1; } .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); } .jobs { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
 @media (max-width: 640px) {
   .saka .logo { height: 36px; }
   .hero { padding: 56px 24px 64px; }
