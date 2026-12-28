@@ -22,6 +22,8 @@ section.band { padding: 80px 0 88px; border-top: 1px solid var(--saka-line); }
 .saka .card { display: flex; flex-direction: column; gap: 14px; padding: 18px 18px 26px; }
 .cover { aspect-ratio: 16 / 10; width: 100%; border-radius: 3px; display: block; object-fit: cover; }
 .photo-top { object-position: center 30%; }
+/* Sublet Club has its own look (yellow tear-off flyer): square corners, and the gaps between tabs show the card behind. */
+.cover.flyer { border-radius: 0; height: auto; }
 div.cover { display: flex; align-items: flex-end; padding: 20px; background: var(--saka-paper-deep); font-weight: 700; font-size: 27px; line-height: 1.25; }
 .saka div.cover.ink { background: #101322; color: #F6F4EE; align-items: center; justify-content: center; }
 .saka div.cover.ink .logo { color: #F6F4EE; height: 46px; }
