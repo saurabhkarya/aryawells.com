@@ -35,6 +35,13 @@ div.cover { display: flex; align-items: flex-end; padding: 20px; background: var
 .card .kind { font-size: 14.5px; color: var(--saka-muted); }
 .card h3 { font-size: 23px; }
 .card p { color: var(--saka-ink-2); font-size: 16px; }
+/* The whole card is the link: the "go" link stretches over it, so a click anywhere on the card follows it. */
+.saka .card { position: relative; transition: border-color .15s, transform .15s; }
+.card .go::after { content: ""; position: absolute; inset: 0; }
+.saka .card:has(a.go:hover) { border-color: var(--saka-ink); transform: translateY(-2px); }
+.saka .card:has(a.go:focus-visible) { outline: 2px solid var(--saka-blue); outline-offset: 3px; }
+.card a.go:focus-visible { outline: none; }
+@media (prefers-reduced-motion: reduce) { .saka .card { transition: none; } .saka .card:has(a.go:hover) { transform: none; } }
 .card .go { margin-top: auto; padding-top: 6px; display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 16px; }
 .jobs { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: 40px 48px; }
 .job { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 6px 24px; padding: 22px 0; border-top: 1px solid var(--saka-line); }
